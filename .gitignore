@@ -1,0 +1,66 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ASP.NET / Blazor
+wwwroot/dist/
+wwwroot/build/
+wwwroot/node_modules/
+
+# npm / node (if used for frontend tooling)
+node_modules/
+
+# Secrets / configs
+appsettings.Development.json
+secrets.json
+
+# Publish output
+publish/
+*.publishsettings
+
+# EF Core migrations snapshot backups
+*Migrations/*Designer.cs
+*Migrations/*.resx
+
+# Test results
+TestResults/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Generated files
+Generated_Code/
+
+# Blazor WASM build cache
+**/wwwroot/_framework/

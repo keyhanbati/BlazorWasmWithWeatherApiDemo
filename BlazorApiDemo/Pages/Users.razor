@@ -1,0 +1,37 @@
+@page "/users"
+@inject HttpClient Http
+@using BlazorApiDemo.Models
+
+<PageTitle>User List</PageTitle>
+
+<h1>User List</h1>
+
+<p>This component demonstrates fetching data from the server.</p>
+
+@if (users == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <ul>
+        @foreach (var user in users)
+        {
+            <li>@user.Id - @user.Name - @user.Email</li>
+        }
+    </ul>
+}
+
+@code {
+    private List<User>? users;
+
+    protected override async Task OnInitializedAsync()
+    { 
+        var http = new HttpClient
+        {
+            BaseAddress = new Uri("https://jsonplaceholder.typicode.com/")
+        };
+        users = await http.GetFromJsonAsync<List<User>>("users");
+    }
+}
+
